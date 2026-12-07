@@ -1,9 +1,9 @@
 ma,hoat_dong,ket_luan,co_so,nguyen_tac,ly_do
-H1,"Dùng vị trí đón, trả để ghép tài xế và tính cước",,,,
-H2,Gửi SMS khuyến mãi theo lịch sử chuyến cho khách chưa bật ô “nhận tiếp thị”,,,,
-H3,"Đọc danh bạ của khách để gợi ý “mời bạn bè”, ô cho phép bật sẵn",,,,
-H4,Cung cấp hành trình một chuyến cho cơ quan điều tra theo văn bản yêu cầu,,,,
-H5,Bán lịch sử chuyến cho công ty bảo hiểm để họ định giá phí xe,,,,
-H6,"Giữ ảnh khuôn mặt tài xế vô thời hạn sau khi tài xế nghỉ, “phòng khi cần”",,,,
-H7,"Dùng số chuyến đã gộp theo quận, không còn từng người, để điều phối xe",,,,
-H8,Khách bấm SOS: gửi vị trí thời gian thực của chuyến cho người thân,,,,
+H1,"Dùng vị trí đón, trả để ghép tài xế và tính cước",DUOC,THOA_THUAN,DUNG_MUC_DICH;TOI_THIEU,"Thuộc trường hợp thực hiện thỏa thuận đặt xe với khách hàng theo Luật 91/2025/QH15 Điều 19 khoản 1, đúng mục đích cốt lõi và chỉ lấy tọa độ điểm đón/trả cần thiết."
+H2,Gửi SMS khuyến mãi theo lịch sử chuyến cho khách chưa bật ô “nhận tiếp thị”,KHONG,DONG_Y,DUNG_MUC_DICH;TRACH_NHIEM,"Mục đích tiếp thị không nằm trong ngoại lệ Điều 19 Luật 91/2025/QH15 nên buộc phải có sự đồng ý hợp lệ riêng theo Điều 9, mà khách chưa bật ô đồng ý."
+H3,"Đọc danh bạ của khách để gợi ý “mời bạn bè”, ô cho phép bật sẵn",KHONG,DONG_Y,TOI_THIEU;DUNG_MUC_DICH,"Ô đồng ý bật sẵn vi phạm Điều 9 Luật 91/2025/QH15 và Điều 6 khoản 3 Nghị định 356/2025/NĐ-CP cấm mặc định đồng ý, đồng thời thu thừa dữ liệu danh bạ của người thứ ba."
+H4,Cung cấp hành trình một chuyến cho cơ quan điều tra theo văn bản yêu cầu,DUOC,KHAN_CAP_AN_NINH,DUNG_MUC_DICH;TOI_THIEU;TRACH_NHIEM,"Thuộc trường hợp phòng, chống tội phạm và vi phạm pháp luật không cần đồng ý theo Luật 91/2025/QH15 Điều 19 khoản 1 điểm b, nhưng chỉ cung cấp đúng một chuyến trong văn bản yêu cầu."
+H5,Bán lịch sử chuyến cho công ty bảo hiểm để họ định giá phí xe,KHONG,KHONG_CO,DUNG_MUC_DICH;AN_TOAN;TRACH_NHIEM,"Hoạt động mua bán dữ liệu cá nhân bị nghiêm cấm theo Luật 91/2025/QH15 (Nghị định 330/2026/NĐ-CP phạt tới 10 lần khoản thu) và không có cơ sở pháp lý."
+H6,"Giữ ảnh khuôn mặt tài xế vô thời hạn sau khi tài xế nghỉ, “phòng khi cần”",KHONG,KHONG_CO,LUU_CO_THOI_HAN;TOI_THIEU,"Lưu giữ vô thời hạn dữ liệu sinh trắc học khi mục đích vận hành đã chấm dứt vi phạm nguyên tắc lưu có thời hạn và tối thiểu hóa tại Luật 91/2025/QH15 Điều 3."
+H7,"Dùng số chuyến đã gộp theo quận, không còn từng người, để điều phối xe",DUOC,THOA_THUAN,TOI_THIEU;AN_TOAN,"Nếu đã tổng hợp thực sự đạt chuẩn k-ẩn danh và l-đa dạng để không nhận dạng lại được cá nhân thì ra khỏi phạm vi dữ liệu cá nhân, phục vụ điều phối theo thỏa thuận dịch vụ."
+H8,Khách bấm SOS: gửi vị trí thời gian thực của chuyến cho người thân,DUOC,BAO_VE_TINH_MANG,DUNG_MUC_DICH;TOI_THIEU,"Thuộc trường hợp bảo vệ ngay tính mạng, sức khỏe của chủ thể dữ liệu trong tình huống khẩn cấp theo Luật 91/2025/QH15 Điều 19 khoản 1 điểm a khi khách chủ động bấm SOS."
