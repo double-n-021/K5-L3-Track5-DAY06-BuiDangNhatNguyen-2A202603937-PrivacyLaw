@@ -1,4 +1,4 @@
-# Capstone · Bản nháp DPIA · @double-n-021
+# Capstone · Bản nháp DPIA · Bùi Đặng Nhật Nguyên · 2A202603937 (@double-n-021)
 
 > 35 phút trong lớp, hoàn thiện trước Ngày 7. Chọn **một** tính năng thật của CaseCo trong catalog của nhóm (không phải FaceCheck,
 > SafeScore). Gợi ý: chia sẻ lịch sử chuyến với đối tác bảo hiểm; ghi âm cuộc gọi tổng đài; gợi ý điểm đến; tệp đối tượng quảng cáo.

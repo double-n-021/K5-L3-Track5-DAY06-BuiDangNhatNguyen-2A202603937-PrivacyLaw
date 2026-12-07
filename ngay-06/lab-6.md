@@ -1,4 +1,4 @@
-# Lab 6 · Ghi kết quả · @double-n-021
+# Lab 6 · Ghi kết quả · Bùi Đặng Nhật Nguyên · 2A202603937 (@double-n-021)
 
 > Ghi đúng kết quả máy in ra. Mỗi "…" phải được thay trước khi chạy `python3 -m labkit`.
 

@@ -1,4 +1,4 @@
-# DPIA · FaceCheck và SafeScore · @double-n-021
+# DPIA · FaceCheck và SafeScore · Bùi Đặng Nhật Nguyên · 2A202603937 (@double-n-021)
 
 > Mẫu cho Lab 6. Thay mọi "…" bằng nội dung thật. Các bảng chi tiết nằm trong `luong-du-lieu.csv`, `muc-dich.csv`, `rui-ro.csv`;
 > ở đây chỉ viết phần máy không tính được. Chạy `python3 scripts/kiem_dpia.py` để soát.

@@ -1,4 +1,4 @@
-# Charter quản trị dữ liệu CaseCo · v0 · @double-n-021
+# Charter quản trị dữ liệu CaseCo · v0 · Bùi Đặng Nhật Nguyên · 2A202603937 (@double-n-021)
 
 > Charter này lớn dần qua 13 ngày. Chép các mục đã nộp ở Checkpoint 1 (Ngày 2–5) từ fork Ngày 5, kể cả phần sửa theo phản hồi. Ngày 6 điền mục "Bảo vệ dữ liệu cá nhân". Các mục khác để nguyên dòng "Điền ở Ngày …".
 

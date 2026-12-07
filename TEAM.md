@@ -1,6 +1,6 @@
 # TEAM · Track 5 · Day 06
 
-- **Tên nhóm**: @double-n-021 (Cá nhân)
+- **Tên nhóm**: Bùi Đặng Nhật Nguyên - 2A202603937 (@double-n-021 · Cá nhân)
 - **Lớp**: Track 5 - Level 3-4 - Cohort 5
 - **Nhóm đọc chéo DPIA của chúng tôi**: Làm cá nhân trên fork riêng (tự đối chiếu theo `RUBRIC.md`, `RULES.md` và `python -m labkit --capstone`)
 
@@ -10,7 +10,7 @@ Trên fork công khai, dùng tên GitHub và để trống họ tên, MSSV. Ghi 
 
 | STT | Tên GitHub | Họ và tên | MSSV | Phân công |
 |---:|---|---|---|---|
-| 1 | @double-n-021 | | | Thực hiện toàn bộ CT1–CT3 (`co-so-phap-ly.csv`, `dong-y.csv`, `ban-do-muc-dich.csv`, `khai-quat.json`), Lab 6 (`luong-du-lieu.csv`, `muc-dich.csv`, `rui-ro.csv`, `dpia.md`, `lab-6.md`) và Capstone Ngày 6 (`capstone/dpia-nhap.md`, `capstone/van-hanh/charter-v0.md`) |
+| 1 | @double-n-021 | Bùi Đặng Nhật Nguyên | 2A202603937 | Thực hiện toàn bộ CT1–CT3 (`co-so-phap-ly.csv`, `dong-y.csv`, `ban-do-muc-dich.csv`, `khai-quat.json`), Lab 6 (`luong-du-lieu.csv`, `muc-dich.csv`, `rui-ro.csv`, `dpia.md`, `lab-6.md`) và Capstone Ngày 6 (`capstone/dpia-nhap.md`, `capstone/van-hanh/charter-v0.md`) |
 
 ## Vai trong ba chu trình và Lab 6
 
